@@ -1,4 +1,4 @@
-# FUTURE_DS_02 — Customer Retention & Churn Analysis
+Customer Retention & Churn Analysis
 
 ## 📌 Project Overview
 This project analyzes customer churn data for a telecom business to identify 
